@@ -4,311 +4,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
 <title>BEHZOD | Personal Brand</title>
-
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  background: #090909;
-  color: #f5f1e8;
-  font-family: Arial, sans-serif;
-  min-height: 100vh;
-}
-
-:root {
-  --gold: #d8ad55;
-}
-
-header {
-  height: 75px;
-  padding: 0 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #292929;
-}
-
-.logo {
-  color: var(--gold);
-  font-size: 28px;
-  font-weight: bold;
-  letter-spacing: 3px;
-}
-
-select {
-  background: #171717;
-  color: var(--gold);
-  border: 1px solid #806333;
-  padding: 11px;
-  border-radius: 7px;
-  cursor: pointer;
-}
-
-main {
-  max-width: 1050px;
-  margin: auto;
-  min-height: 520px;
-  padding: 65px 25px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 55px;
-}
-
-.photo {
-  width: 305px;
-  flex-shrink: 0;
-}
-
-.photo img {
-  width: 100%;
-  display: block;
-  border: 1px solid var(--gold);
-  border-radius: 17px;
-  box-shadow: 0 0 35px #d8ad5520;
-}
-
-.content {
-  max-width: 520px;
-}
-
-.mark {
-  color: var(--gold);
-  font-size: 19px;
-  letter-spacing: 6px;
-  margin-bottom: 20px;
-}
-
-h1 {
-  color: var(--gold);
-  font-size: clamp(48px, 6vw, 70px);
-  letter-spacing: 5px;
-  margin-bottom: 12px;
-}
-
-.tagline {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 13px;
-  margin-bottom: 32px;
-}
-
-.intro {
-  color: #c4c4c4;
-  font-size: 16px;
-  line-height: 1.9;
-  margin-bottom: 30px;
-}
-
-h2 {
-  color: var(--gold);
-  font-size: 20px;
-  margin-bottom: 17px;
-}
-
-.links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.btn {
-  display: inline-block;
-  text-decoration: none;
-  color: white;
-  border: 1px solid #806333;
-  padding: 13px 20px;
-  border-radius: 8px;
-  transition: 0.3s;
-  font-size: 14px;
-}
-
-.btn:hover {
-  background: var(--gold);
-  color: #090909;
-}
-
-.phone {
-  margin-top: 23px;
-}
-
-.phone a {
-  display: inline-block;
-  color: var(--gold);
-  text-decoration: none;
-  font-size: 19px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  padding: 12px 0;
-}
-
-.phone a:hover {
-  color: white;
-}
-
-.location {
-  margin-top: 20px;
-  color: #aaa;
-  font-size: 14px;
-}
-
-footer {
-  border-top: 1px solid #292929;
-  padding: 27px;
-  text-align: center;
-  color: #777;
-  font-size: 12px;
-}
-
-@media(max-width:700px) {
-  header {
-    padding: 0 20px;
-  }
-
-  main {
-    flex-direction: column;
-    padding: 45px 22px;
-    gap: 35px;
-    text-align: center;
-  }
-
-  .photo {
-    width: min(280px, 85%);
-  }
-
-  .links {
-    justify-content: center;
-  }
-
-  .mark {
-    font-size: 14px;
-    letter-spacing: 4px;
-  }
-
-  h1 {
-    font-size: 48px;
-  }
-
-  .tagline {
-    font-size: 11px;
-    letter-spacing: 3px;
-  }
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090909;color:#f5f1e8;font-family:Arial,sans-serif}
+:root{--gold:#d8ad55}
+header{height:75px;padding:0 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292929}
+.logo{color:var(--gold);font-size:28px;font-weight:bold;letter-spacing:3px}
+select{background:#171717;color:var(--gold);border:1px solid #806333;padding:11px;border-radius:7px}
+main{max-width:1050px;margin:auto;min-height:520px;padding:65px 25px;display:flex;align-items:center;justify-content:center;gap:55px}
+.photo{width:305px;flex-shrink:0}
+.photo img{width:100%;display:block;border:1px solid var(--gold);border-radius:17px;box-shadow:0 0 35px #d8ad5520}
+.content{max-width:520px}
+.mark{color:var(--gold);font-size:19px;letter-spacing:6px;margin-bottom:20px}
+h1{color:var(--gold);font-size:clamp(48px,6vw,70px);letter-spacing:5px;margin-bottom:12px}
+.tagline{color:var(--gold);letter-spacing:4px;font-size:13px;margin-bottom:32px}
+.intro{color:#c4c4c4;font-size:16px;line-height:1.9;margin-bottom:30px}
+h2{color:var(--gold);font-size:20px;margin-bottom:17px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;text-decoration:none;color:white;border:1px solid #806333;padding:13px 20px;border-radius:8px;transition:.3s;font-size:14px}
+.btn:hover{background:var(--gold);color:#090909}
+.phone{margin-top:15px}
+.phone a{display:inline-block;background:var(--gold);color:#090909;text-decoration:none;font-size:15px;font-weight:bold;padding:13px 18px;border-radius:8px}
+.location{margin-top:25px;color:#aaa;font-size:14px}
+footer{border-top:1px solid #292929;padding:27px;text-align:center;color:#777;font-size:12px}
+@media(max-width:700px){
+header{padding:0 20px}
+main{flex-direction:column;padding:45px 22px;gap:35px;text-align:center}
+.photo{width:min(280px,85%)}
+.links{justify-content:center}
+.mark{font-size:14px;letter-spacing:4px}
+h1{font-size:48px}
+.tagline{font-size:11px;letter-spacing:3px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">B.</div>
-
-  <select id="language" onchange="changeLanguage()">
-    <option value="uz">uz O‘zbekcha</option>
-    <option value="en">GB English</option>
-    <option value="ru">RU Русский</option>
-  </select>
+<div class="logo">B.</div>
+<select id="language" onchange="changeLanguage()">
+<option value="uz">uz O‘zbekcha</option>
+<option value="en">GB English</option>
+<option value="ru">RU Русский</option>
+</select>
 </header>
 
 <main>
+<div class="photo">
+<img src="./Luxury%20Portrait%20with%20Gold%20Accents.png" alt="Behzod">
+</div>
 
-  <div class="photo">
-    <img
-      src="./Luxury%20Portrait%20with%20Gold%20Accents.png"
-      alt="Behzod professional portrait">
-  </div>
+<div class="content">
+<div class="mark">PERSONAL BRAND</div>
+<h1>BEHZOD</h1>
+<div class="tagline">DREAM • PLAN • ACHIEVE</div>
 
-  <div class="content">
+<p class="intro" id="intro">
+Xush kelibsiz! Bu mening shaxsiy sahifam.
+Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.
+</p>
 
-    <div class="mark">PERSONAL BRAND</div>
+<h2 id="contactTitle">Men bilan bog‘laning</h2>
 
-    <h1>BEHZOD</h1>
+<div class="links">
+<a class="btn" href="https://t.me/Behzod_arge" target="_blank">Telegram</a>
+<a class="btn" href="https://instagram.com/rustamoff_bek" target="_blank">Instagram</a>
+<a class="btn" href="https://wa.me/998883052897" target="_blank">WhatsApp</a>
+</div>
 
-    <div class="tagline">DREAM • PLAN • ACHIEVE</div>
+<div class="phone">
+<a href="tel:+998883052897">☎ Telefon qilish: +998 88 305 28 97</a>
+</div>
 
-    <p class="intro" id="intro">
-      Xush kelibsiz! Bu mening shaxsiy sahifam.
-      Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.
-    </p>
-
-    <h2 id="contactTitle">Men bilan bog‘laning</h2>
-
-    <div class="links">
-
-      <a class="btn"
-         href="https://t.me/"
-         target="_blank">Telegram</a>
-
-      <a class="btn"
-         href="https://instagram.com/"
-         target="_blank">Instagram</a>
-
-      <a class="btn"
-         href="https://wa.me/998883052897"
-         target="_blank">WhatsApp</a>
-
-    </div>
-
-    <div class="phone">
-      <a href="tel:+998883052897">
-        ☎ +998 88 305 28 97
-      </a>
-    </div>
-
-    <div class="location" id="location">
-      📍 Jizzax, O‘zbekiston
-    </div>
-
-  </div>
-
+<div class="location" id="location">📍 Jizzax, O‘zbekiston</div>
+</div>
 </main>
 
-<footer>
-  © 2026 BEHZOD. All rights reserved.
-</footer>
+<footer>© 2026 BEHZOD. All rights reserved.</footer>
 
 <script>
-
-const translations = {
-
-  uz: {
-    intro: "Xush kelibsiz! Bu mening shaxsiy sahifam. Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.",
-    contact: "Men bilan bog‘laning",
-    location: "📍 Jizzax, O‘zbekiston"
-  },
-
-  en: {
-    intro: "Welcome to my personal page. Exploring business, technology, artificial intelligence and new opportunities.",
-    contact: "Get in touch",
-    location: "📍 Jizzakh, Uzbekistan"
-  },
-
-  ru: {
-    intro: "Добро пожаловать на мою личную страницу. Бизнес, технологии, искусственный интеллект и новые возможности.",
-    contact: "Связаться со мной",
-    location: "📍 Джизак, Узбекистан"
-  }
-
-};
-
-function changeLanguage() {
-
-  const lang = document.getElementById("language").value;
-  const t = translations[lang];
-
-  document.getElementById("intro").textContent = t.intro;
-  document.getElementById("contactTitle").textContent = t.contact;
-  document.getElementById("location").textContent = t.location;
-
-  document.documentElement.lang = lang;
+const translations={
+uz:{
+intro:"Xush kelibsiz! Bu mening shaxsiy sahifam. Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.",
+contact:"Men bilan bog‘laning",
+location:"📍 Jizzax, O‘zbekiston"
+},
+en:{
+intro:"Welcome to my personal page. Exploring business, technology, artificial intelligence and new opportunities.",
+contact:"Get in touch",
+location:"📍 Jizzakh, Uzbekistan"
+},
+ru:{
+intro:"Добро пожаловать на мою личную страницу. Бизнес, технологии, искусственный интеллект и новые возможности.",
+contact:"Связаться со мной",
+location:"📍 Джизак, Узбекистан"
 }
-
+};
+function changeLanguage(){
+const lang=document.getElementById("language").value;
+const t=translations[lang];
+document.getElementById("intro").textContent=t.intro;
+document.getElementById("contactTitle").textContent=t.contact;
+document.getElementById("location").textContent=t.location;
+document.documentElement.lang=lang;
+}
 </script>
-
 </body>
 </html>
