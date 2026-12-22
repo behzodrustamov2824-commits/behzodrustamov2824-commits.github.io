@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>BEHZOD | Personal Brand</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#090909;color:#f5f1e8;font-family:Arial,sans-serif;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 8%;border-bottom:1px solid #29231a}
+.logo{color:#d8ad55;font-size:27px;font-weight:bold;letter-spacing:4px}
+select{background:#171717;color:#d8ad55;border:1px solid #8b6b35;padding:10px;border-radius:8px}
+main{max-width:950px;margin:auto;padding:100px 25px 60px;text-align:center}
+.mark{font-size:65px;color:#d8ad55;margin-bottom:18px}
+h1{font-size:clamp(45px,9vw,85px);letter-spacing:8px;color:#e5c477}
+.tagline{color:#c5a45f;letter-spacing:4px;margin:20px 0 35px}
+.intro{color:#b9b5ad;font-size:17px;line-height:1.8;max-width:650px;margin:0 auto 35px}
+h2{color:#d8ad55;margin:45px 0 20px;font-size:23px}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:13px}
+.btn{display:inline-block;text-decoration:none;color:#e8c77f;border:1px solid #9a7539;padding:15px 23px;border-radius:8px;transition:.2s}
+.btn:hover{background:#d8ad55;color:#090909}
+.location{margin-top:35px;color:#aaa}
+footer{border-top:1px solid #29231a;text-align:center;padding:25px;color:#777;font-size:13px}
+@media(max-width:550px){header{padding:20px}main{padding-top:65px}.logo{font-size:21px}h1{letter-spacing:4px}.tagline{font-size:11px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">B.</div>
+<select id="language" onchange="changeLanguage()">
+<option value="uz">🇺🇿 O‘zbekcha</option>
+<option value="en">🇬🇧 English</option>
+<option value="ru">🇷🇺 Русский</option>
+</select>
+</header>
+
+<main>
+<div class="mark">B</div>
+<h1>BEHZOD</h1>
+<div class="tagline" id="tagline">DREAM • PLAN • ACHIEVE</div>
+<p class="intro" id="intro">
+Xush kelibsiz! Bu mening shaxsiy sahifam.
+Biznes, texnologiya va yangi imkoniyatlar sari.
+</p>
+
+<h2 id="contactTitle">Men bilan bog‘laning</h2>
+<div class="links">
+<a class="btn" href="tel:+998883052897" id="phone">☎ Telefon</a>
+<a class="btn" href="https://t.me/Behzod_arge" target="_blank">Telegram</a>
+<a class="btn" href="https://instagram.com/rustamoff_bek" target="_blank">Instagram</a>
+<a class="btn" href="https://wa.me/998883052897" target="_blank">WhatsApp</a>
+</div>
+
+<div class="location" id="location">📍 Jizzax, Uzbekistan</div>
+</main>
+
+<footer>© 2026 BEHZOD. All rights reserved.</footer>
+
+<script>
+const translations={
+uz:{
+tagline:"DREAM • PLAN • ACHIEVE",
+intro:"Xush kelibsiz! Bu mening shaxsiy sahifam. Biznes, texnologiya va yangi imkoniyatlar sari.",
+contact:"Men bilan bog‘laning",
+phone:"☎ Telefon",
+location:"📍 Jizzax, O‘zbekiston"
+},
+en:{
+tagline:"DREAM • PLAN • ACHIEVE",
+intro:"Welcome to my personal page. Exploring business, technology and new opportunities.",
+contact:"Get in touch",
+phone:"☎ Call me",
+location:"📍 Jizzakh, Uzbekistan"
+},
+ru:{
+tagline:"МЕЧТАЙ • ПЛАНИРУЙ • ДОСТИГАЙ",
+intro:"Добро пожаловать на мою личную страницу. Бизнес, технологии и новые возможности.",
+contact:"Связаться со мной",
+phone:"☎ Позвонить",
+location:"📍 Джизак, Узбекистан"
+}
+};
+
+function changeLanguage(){
+const lang=document.getElementById("language").value;
+const t=translations[lang];
+document.getElementById("tagline").textContent=t.tagline;
+document.getElementById("intro").textContent=t.intro;
+document.getElementById("contactTitle").textContent=t.contact;
+document.getElementById("phone").textContent=t.phone;
+document.getElementById("location").textContent=t.location;
+document.documentElement.lang=lang;
+}
+</script>
+</body>
+</html>
