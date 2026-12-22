@@ -4,216 +4,201 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
-<meta name="description" content="BEHZOD — Personal Brand. Business, technology and new opportunities.">
+<meta name="theme-color" content="#090909">
 <title>BEHZOD | Personal Brand</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-:root{
---gold:#dfb45d;
---dark:#080808;
---white:#f5f1e8;
---muted:#aaa;
+body {
+  background: #090909;
+  color: #f5f1e8;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
 }
 
-body{
-background:var(--dark);
-color:var(--white);
-font-family:Arial,sans-serif;
-min-height:100vh;
+:root {
+  --gold: #d8ad55;
 }
 
-header{
-height:75px;
-padding:0 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-border-bottom:1px solid #282828;
+header {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292929;
 }
 
-.logo{
-font-size:28px;
-font-weight:bold;
-letter-spacing:3px;
-color:var(--gold);
+.logo {
+  color: var(--gold);
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 3px;
 }
 
-select{
-background:#151515;
-color:var(--gold);
-border:1px solid #8b6b35;
-padding:11px 14px;
-border-radius:7px;
-cursor:pointer;
+select {
+  background: #171717;
+  color: var(--gold);
+  border: 1px solid #806333;
+  padding: 11px;
+  border-radius: 7px;
+  cursor: pointer;
 }
 
-main{
-max-width:1100px;
-margin:auto;
-padding:65px 25px;
-min-height:530px;
-display:flex;
-align-items:center;
-justify-content:center;
-gap:60px;
-flex-wrap:wrap;
+main {
+  max-width: 1050px;
+  margin: auto;
+  min-height: 520px;
+  padding: 65px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
 }
 
-.photo{
-width:310px;
-height:400px;
-overflow:hidden;
-border-radius:18px;
-border:1px solid var(--gold);
-box-shadow:0 0 40px #dfb45d20;
-animation:appear 1s ease;
+.photo {
+  width: 305px;
+  flex-shrink: 0;
 }
 
-.photo img{
-width:100%;
-height:100%;
-object-fit:cover;
-object-position:center 35%;
+.photo img {
+  width: 100%;
+  display: block;
+  border: 1px solid var(--gold);
+  border-radius: 17px;
+  box-shadow: 0 0 35px #d8ad5520;
 }
 
-.content{
-max-width:510px;
-animation:appear 1.2s ease;
+.content {
+  max-width: 520px;
 }
 
-.mark{
-color:var(--gold);
-font-size:17px;
-letter-spacing:6px;
-margin-bottom:20px;
+.mark {
+  color: var(--gold);
+  font-size: 19px;
+  letter-spacing: 6px;
+  margin-bottom: 20px;
 }
 
-h1{
-font-size:clamp(48px,7vw,75px);
-letter-spacing:5px;
-color:var(--gold);
-margin-bottom:15px;
+h1 {
+  color: var(--gold);
+  font-size: clamp(48px, 6vw, 70px);
+  letter-spacing: 5px;
+  margin-bottom: 12px;
 }
 
-.tagline{
-color:var(--gold);
-font-size:13px;
-letter-spacing:4px;
-margin-bottom:32px;
+.tagline {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 13px;
+  margin-bottom: 32px;
 }
 
-.intro{
-color:#c5c5c5;
-font-size:17px;
-line-height:1.9;
-margin-bottom:35px;
+.intro {
+  color: #c4c4c4;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 30px;
 }
 
-h2{
-font-size:21px;
-color:var(--gold);
-margin-bottom:20px;
+h2 {
+  color: var(--gold);
+  font-size: 20px;
+  margin-bottom: 17px;
 }
 
-.links{
-display:flex;
-flex-wrap:wrap;
-gap:12px;
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
-.btn{
-display:inline-block;
-text-decoration:none;
-color:var(--white);
-border:1px solid #95743e;
-padding:14px 17px;
-border-radius:8px;
-font-size:14px;
-transition:.3s;
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  border: 1px solid #806333;
+  padding: 13px 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+  font-size: 14px;
 }
 
-.btn:hover{
-background:var(--gold);
-color:#080808;
-transform:translateY(-3px);
+.btn:hover {
+  background: var(--gold);
+  color: #090909;
 }
 
-.phone{
-background:var(--gold);
-color:#080808;
-font-weight:bold;
-border-color:var(--gold);
+.phone {
+  margin-top: 23px;
 }
 
-.phone:hover{
-background:#f3d28b;
+.phone a {
+  display: inline-block;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 12px 0;
 }
 
-.location{
-margin-top:30px;
-font-size:14px;
-color:#aaa;
+.phone a:hover {
+  color: white;
 }
 
-footer{
-border-top:1px solid #282828;
-text-align:center;
-padding:25px;
-color:#777;
-font-size:12px;
+.location {
+  margin-top: 20px;
+  color: #aaa;
+  font-size: 14px;
 }
 
-@keyframes appear{
-from{
-opacity:0;
-transform:translateY(20px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
+footer {
+  border-top: 1px solid #292929;
+  padding: 27px;
+  text-align: center;
+  color: #777;
+  font-size: 12px;
 }
 
-@media(max-width:700px){
+@media(max-width:700px) {
+  header {
+    padding: 0 20px;
+  }
 
-header{
-padding:0 20px;
-}
+  main {
+    flex-direction: column;
+    padding: 45px 22px;
+    gap: 35px;
+    text-align: center;
+  }
 
-main{
-padding:45px 20px;
-gap:35px;
-}
+  .photo {
+    width: min(280px, 85%);
+  }
 
-.photo{
-width:270px;
-height:350px;
-}
+  .links {
+    justify-content: center;
+  }
 
-.content{
-text-align:center;
-}
+  .mark {
+    font-size: 14px;
+    letter-spacing: 4px;
+  }
 
-.links{
-justify-content:center;
-}
+  h1 {
+    font-size: 48px;
+  }
 
-h1{
-font-size:48px;
-}
-
-.mark{
-font-size:13px;
-letter-spacing:4px;
-}
-
+  .tagline {
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
 }
 </style>
 </head>
@@ -221,130 +206,106 @@ letter-spacing:4px;
 <body>
 
 <header>
-<div class="logo">B.</div>
+  <div class="logo">B.</div>
 
-<select id="language" onchange="changeLanguage()">
-<option value="uz">🇺🇿 O‘zbekcha</option>
-<option value="en">🇬🇧 English</option>
-<option value="ru">🇷🇺 Русский</option>
-</select>
+  <select id="language" onchange="changeLanguage()">
+    <option value="uz">uz O‘zbekcha</option>
+    <option value="en">GB English</option>
+    <option value="ru">RU Русский</option>
+  </select>
 </header>
 
 <main>
 
-<div class="photo">
-<img
-src="./Luxury%20Portrait%20with%20Gold%20Accents.png"
-alt="BEHZOD Personal Brand">
-</div>
+  <div class="photo">
+    <img
+      src="./Luxury%20Portrait%20with%20Gold%20Accents.png"
+      alt="Behzod professional portrait">
+  </div>
 
-<div class="content">
+  <div class="content">
 
-<div class="mark">PERSONAL BRAND</div>
+    <div class="mark">PERSONAL BRAND</div>
 
-<h1>BEHZOD</h1>
+    <h1>BEHZOD</h1>
 
-<div class="tagline">
-DREAM • PLAN • ACHIEVE
-</div>
+    <div class="tagline">DREAM • PLAN • ACHIEVE</div>
 
-<p class="intro" id="intro">
-Xush kelibsiz! Bu mening shaxsiy sahifam.
-Biznes, texnologiya, sun’iy intellekt
-va yangi imkoniyatlar sari.
-</p>
+    <p class="intro" id="intro">
+      Xush kelibsiz! Bu mening shaxsiy sahifam.
+      Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.
+    </p>
 
-<h2 id="contactTitle">
-Men bilan bog‘laning
-</h2>
+    <h2 id="contactTitle">Men bilan bog‘laning</h2>
 
-<div class="links">
+    <div class="links">
 
-<a class="btn phone"
-href="tel:+998883052897"
-id="phone">
-☎ Telefon qilish
-</a>
+      <a class="btn"
+         href="https://t.me/"
+         target="_blank">Telegram</a>
 
-<a class="btn"
-href="#"
-target="_blank"
-rel="noopener"
-id="telegram">
-Telegram
-</a>
+      <a class="btn"
+         href="https://instagram.com/"
+         target="_blank">Instagram</a>
 
-<a class="btn"
-href="#"
-target="_blank"
-rel="noopener"
-id="instagram">
-Instagram
-</a>
+      <a class="btn"
+         href="https://wa.me/998883052897"
+         target="_blank">WhatsApp</a>
 
-<a class="btn"
-href="https://wa.me/998883052897"
-target="_blank"
-rel="noopener"
-id="whatsapp">
-WhatsApp
-</a>
+    </div>
 
-</div>
+    <div class="phone">
+      <a href="tel:+998883052897">
+        ☎ +998 88 305 28 97
+      </a>
+    </div>
 
-<div class="location" id="location">
-📍 Jizzax, O‘zbekiston
-</div>
+    <div class="location" id="location">
+      📍 Jizzax, O‘zbekiston
+    </div>
 
-</div>
+  </div>
+
 </main>
 
 <footer>
-© 2026 BEHZOD. All rights reserved.
+  © 2026 BEHZOD. All rights reserved.
 </footer>
 
 <script>
 
-const translations={
+const translations = {
 
-uz:{
-intro:"Xush kelibsiz! Bu mening shaxsiy sahifam. Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.",
-contact:"Men bilan bog‘laning",
-phone:"☎ Telefon qilish",
-location:"📍 Jizzax, O‘zbekiston"
-},
+  uz: {
+    intro: "Xush kelibsiz! Bu mening shaxsiy sahifam. Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.",
+    contact: "Men bilan bog‘laning",
+    location: "📍 Jizzax, O‘zbekiston"
+  },
 
-en:{
-intro:"Welcome to my personal website. Exploring business, technology, artificial intelligence and new opportunities.",
-contact:"Get in touch",
-phone:"☎ Call me",
-location:"📍 Jizzakh, Uzbekistan"
-},
+  en: {
+    intro: "Welcome to my personal page. Exploring business, technology, artificial intelligence and new opportunities.",
+    contact: "Get in touch",
+    location: "📍 Jizzakh, Uzbekistan"
+  },
 
-ru:{
-intro:"Добро пожаловать на мою личную страницу. Бизнес, технологии, искусственный интеллект и новые возможности.",
-contact:"Связаться со мной",
-phone:"☎ Позвонить",
-location:"📍 Джизак, Узбекистан"
-}
+  ru: {
+    intro: "Добро пожаловать на мою личную страницу. Бизнес, технологии, искусственный интеллект и новые возможности.",
+    contact: "Связаться со мной",
+    location: "📍 Джизак, Узбекистан"
+  }
 
 };
 
-function changeLanguage(){
+function changeLanguage() {
 
-const lang=document.getElementById("language").value;
-const t=translations[lang];
+  const lang = document.getElementById("language").value;
+  const t = translations[lang];
 
-document.getElementById("intro").textContent=t.intro;
+  document.getElementById("intro").textContent = t.intro;
+  document.getElementById("contactTitle").textContent = t.contact;
+  document.getElementById("location").textContent = t.location;
 
-document.getElementById("contactTitle").textContent=t.contact;
-
-document.getElementById("phone").textContent=t.phone;
-
-document.getElementById("location").textContent=t.location;
-
-document.documentElement.lang=lang;
-
+  document.documentElement.lang = lang;
 }
 
 </script>
