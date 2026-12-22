@@ -5,20 +5,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
+<meta name="description" content="BEHZOD — Personal Brand. Business, technology and new opportunities.">
 <title>BEHZOD | Personal Brand</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
 
 :root{
---gold:#d9ad55;
---bg:#080808;
+--gold:#dfb45d;
+--dark:#080808;
 --white:#f5f1e8;
 --muted:#aaa;
 }
 
 body{
-background:var(--bg);
+background:var(--dark);
 color:var(--white);
 font-family:Arial,sans-serif;
 min-height:100vh;
@@ -28,23 +33,23 @@ header{
 height:75px;
 padding:0 8%;
 display:flex;
-align-items:center;
 justify-content:space-between;
-border-bottom:1px solid #252525;
+align-items:center;
+border-bottom:1px solid #282828;
 }
 
 .logo{
 font-size:28px;
 font-weight:bold;
-color:var(--gold);
 letter-spacing:3px;
+color:var(--gold);
 }
 
 select{
 background:#151515;
 color:var(--gold);
 border:1px solid #8b6b35;
-padding:11px;
+padding:11px 14px;
 border-radius:7px;
 cursor:pointer;
 }
@@ -52,21 +57,22 @@ cursor:pointer;
 main{
 max-width:1100px;
 margin:auto;
-padding:75px 25px;
+padding:65px 25px;
+min-height:530px;
 display:flex;
 align-items:center;
 justify-content:center;
-gap:65px;
+gap:60px;
 flex-wrap:wrap;
 }
 
 .photo{
-width:340px;
-height:440px;
-border-radius:18px;
+width:310px;
+height:400px;
 overflow:hidden;
-border:1px solid #a27c39;
-box-shadow:0 0 45px #d9ad5520;
+border-radius:18px;
+border:1px solid var(--gold);
+box-shadow:0 0 40px #dfb45d20;
 animation:appear 1s ease;
 }
 
@@ -78,41 +84,41 @@ object-position:center 35%;
 }
 
 .content{
-max-width:520px;
+max-width:510px;
 animation:appear 1.2s ease;
 }
 
 .mark{
 color:var(--gold);
-font-size:22px;
-letter-spacing:7px;
-margin-bottom:18px;
+font-size:17px;
+letter-spacing:6px;
+margin-bottom:20px;
 }
 
 h1{
-font-size:clamp(45px,7vw,75px);
+font-size:clamp(48px,7vw,75px);
 letter-spacing:5px;
 color:var(--gold);
 margin-bottom:15px;
 }
 
 .tagline{
+color:var(--gold);
 font-size:13px;
 letter-spacing:4px;
-color:var(--gold);
-margin-bottom:30px;
+margin-bottom:32px;
 }
 
 .intro{
+color:#c5c5c5;
 font-size:17px;
 line-height:1.9;
-color:#c5c5c5;
 margin-bottom:35px;
 }
 
 h2{
-color:var(--gold);
 font-size:21px;
+color:var(--gold);
 margin-bottom:20px;
 }
 
@@ -123,13 +129,14 @@ gap:12px;
 }
 
 .btn{
+display:inline-block;
 text-decoration:none;
 color:var(--white);
-border:1px solid #8c6b35;
-padding:14px 20px;
+border:1px solid #95743e;
+padding:14px 17px;
 border-radius:8px;
-transition:.3s;
 font-size:14px;
+transition:.3s;
 }
 
 .btn:hover{
@@ -138,32 +145,75 @@ color:#080808;
 transform:translateY(-3px);
 }
 
+.phone{
+background:var(--gold);
+color:#080808;
+font-weight:bold;
+border-color:var(--gold);
+}
+
+.phone:hover{
+background:#f3d28b;
+}
+
 .location{
-margin-top:35px;
-color:#aaa;
+margin-top:30px;
 font-size:14px;
+color:#aaa;
 }
 
 footer{
-border-top:1px solid #252525;
+border-top:1px solid #282828;
 text-align:center;
 padding:25px;
-font-size:12px;
 color:#777;
+font-size:12px;
 }
 
 @keyframes appear{
-from{opacity:0;transform:translateY(20px)}
-to{opacity:1;transform:translateY(0)}
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
 }
 
 @media(max-width:700px){
-header{padding:0 20px}
-main{padding:45px 20px;gap:35px}
-.photo{width:270px;height:350px}
-.content{text-align:center}
-.links{justify-content:center}
-h1{font-size:48px}
+
+header{
+padding:0 20px;
+}
+
+main{
+padding:45px 20px;
+gap:35px;
+}
+
+.photo{
+width:270px;
+height:350px;
+}
+
+.content{
+text-align:center;
+}
+
+.links{
+justify-content:center;
+}
+
+h1{
+font-size:48px;
+}
+
+.mark{
+font-size:13px;
+letter-spacing:4px;
+}
+
 }
 </style>
 </head>
@@ -185,7 +235,7 @@ h1{font-size:48px}
 <div class="photo">
 <img
 src="./Luxury%20Portrait%20with%20Gold%20Accents.png"
-alt="Behzod professional portrait">
+alt="BEHZOD Personal Brand">
 </div>
 
 <div class="content">
@@ -194,7 +244,9 @@ alt="Behzod professional portrait">
 
 <h1>BEHZOD</h1>
 
-<div class="tagline">DREAM • PLAN • ACHIEVE</div>
+<div class="tagline">
+DREAM • PLAN • ACHIEVE
+</div>
 
 <p class="intro" id="intro">
 Xush kelibsiz! Bu mening shaxsiy sahifam.
@@ -202,12 +254,42 @@ Biznes, texnologiya, sun’iy intellekt
 va yangi imkoniyatlar sari.
 </p>
 
-<h2 id="contactTitle">Men bilan bog‘laning</h2>
+<h2 id="contactTitle">
+Men bilan bog‘laning
+</h2>
 
 <div class="links">
-<a class="btn" id="telegram" href="#" target="_blank">Telegram</a>
-<a class="btn" id="instagram" href="#" target="_blank">Instagram</a>
-<a class="btn" id="whatsapp" href="#" target="_blank">WhatsApp</a>
+
+<a class="btn phone"
+href="tel:+998883052897"
+id="phone">
+☎ Telefon qilish
+</a>
+
+<a class="btn"
+href="#"
+target="_blank"
+rel="noopener"
+id="telegram">
+Telegram
+</a>
+
+<a class="btn"
+href="#"
+target="_blank"
+rel="noopener"
+id="instagram">
+Instagram
+</a>
+
+<a class="btn"
+href="https://wa.me/998883052897"
+target="_blank"
+rel="noopener"
+id="whatsapp">
+WhatsApp
+</a>
+
 </div>
 
 <div class="location" id="location">
@@ -228,31 +310,41 @@ const translations={
 uz:{
 intro:"Xush kelibsiz! Bu mening shaxsiy sahifam. Biznes, texnologiya, sun’iy intellekt va yangi imkoniyatlar sari.",
 contact:"Men bilan bog‘laning",
+phone:"☎ Telefon qilish",
 location:"📍 Jizzax, O‘zbekiston"
 },
 
 en:{
 intro:"Welcome to my personal website. Exploring business, technology, artificial intelligence and new opportunities.",
 contact:"Get in touch",
+phone:"☎ Call me",
 location:"📍 Jizzakh, Uzbekistan"
 },
 
 ru:{
 intro:"Добро пожаловать на мою личную страницу. Бизнес, технологии, искусственный интеллект и новые возможности.",
 contact:"Связаться со мной",
+phone:"☎ Позвонить",
 location:"📍 Джизак, Узбекистан"
 }
 
 };
 
 function changeLanguage(){
+
 const lang=document.getElementById("language").value;
 const t=translations[lang];
 
 document.getElementById("intro").textContent=t.intro;
+
 document.getElementById("contactTitle").textContent=t.contact;
+
+document.getElementById("phone").textContent=t.phone;
+
 document.getElementById("location").textContent=t.location;
+
 document.documentElement.lang=lang;
+
 }
 
 </script>
